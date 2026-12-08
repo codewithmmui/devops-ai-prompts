@@ -276,6 +276,8 @@ Got a prompt that saved you during an incident? Add it! See [CONTRIBUTING.md](CO
 
 ## More from me
 
+- [k8s-troubleshooting-playbook](https://github.com/codewithmmui/k8s-troubleshooting-playbook) - Step-by-step fixes for common Kubernetes errors.
+- [devops-scenario-interviews](https://github.com/codewithmmui/devops-scenario-interviews) - Real-world DevOps interview scenarios with model answers.
 - [awesome-ai-devops](https://github.com/codewithmmui/awesome-ai-devops) - 43 open-source AI tools for DevOps, SRE and Kubernetes.
 - [agents-md-for-infra](https://github.com/codewithmmui/agents-md-for-infra) - AGENTS.md / CLAUDE.md templates so AI coding agents work safely in infrastructure repos.
 
